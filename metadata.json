@@ -1,0 +1,5 @@
+{
+  "name": "DDS2BMP Pro + AI",
+  "description": "A professional-grade batch DDS to BMP converter with local processing and optional Gemini-powered texture analysis.",
+  "requestFramePermissions": []
+}
